@@ -1,0 +1,1 @@
+{"functions":[{"name":"putHandler","arn":"arn:aws:lambda:eu-north-1:272103762138:function:vidshare-put-handler-second","region":"eu-north-1","entryFile":"lambdas\\putHandler.js"}]}
